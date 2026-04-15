@@ -29,7 +29,6 @@ public class Lote {
     public float getCalcularPrecioVentaPieza(){
         float costoProduccion = 0;
         costoProduccion = prendaLote.getCostoProduccion() * 1.15f;
-        //System.out.print("Precio de venta por una prenda: ");
         return costoProduccion;
     }
 
